@@ -1,0 +1,23 @@
+@import "tailwindcss";
+@import "pretendard/dist/web/static/pretendard.css";
+
+html,
+body {
+    margin: 0px;
+    width: 100%;
+    background-color: rgb(246, 246, 246);
+    display: flex;
+    color: #333;
+    font-family: "Pretendard", sans-serif;
+}
+
+#root {
+    max-width: 600px;
+    background-color: white;
+    width: 100%;
+    min-height: 100vh;
+    height: 100%;
+    margin: 0 auto;
+    box-shadow: rgba(100, 100, 100, 0.2) 0px 0px 20px 0px;
+    padding: 0px 20px;
+}
